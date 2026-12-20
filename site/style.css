@@ -60,7 +60,6 @@
 
 /* ---- Base ---- */
 * { box-sizing: border-box; min-width: 0; }
-/* Links within the page glide there, also with reduced motion: the reader asked to go. */
 html { scroll-padding-top: 5.5rem; scroll-behavior: smooth; }
 body {
   margin: 0;
@@ -215,24 +214,20 @@ h3 { margin: 0 0 .6rem; font-size: clamp(1.25rem, 2.6vw, 1.55rem); line-height: 
   .obi { bottom: 30%; left: -1rem; right: -1rem; padding-left: 1.5rem; padding-right: calc(1rem + 30%); text-align: left; }
 }
 
-/* ---- Motion: one entrance, and sections that rise into view. Off for whoever asks. ---- */
+/* ---- Motion: one entrance, and sections that rise into view. It plays for everyone, also with
+   reduced motion set: it is short, and it happens once. ---- */
 @keyframes rise { from { opacity: 0; transform: translateY(28px); } }
 @keyframes slide-in { from { opacity: 0; transform: translateX(14%) translateY(12px); } }
 @keyframes band { from { transform: scaleX(0); } }
 @keyframes appear { from { opacity: 0; } }
-@media (prefers-reduced-motion: no-preference) {
-  .hero h1 { animation: rise .8s cubic-bezier(.2, .7, .2, 1) both; }
-  .lead { animation: rise .8s .1s cubic-bezier(.2, .7, .2, 1) both; }
-  .actions { animation: rise .8s .2s cubic-bezier(.2, .7, .2, 1) both; }
-  .needs { animation: rise .8s .28s cubic-bezier(.2, .7, .2, 1) both; }
-  .desk { animation: rise 1s .35s cubic-bezier(.2, .7, .2, 1) both; }
-  .hand { animation: slide-in 1s .6s cubic-bezier(.2, .7, .2, 1) both; }
-  .obi { animation: band .7s .95s cubic-bezier(.7, 0, .2, 1) both; }
-  .obi span { display: inline-block; animation: appear .5s 1.5s both; }
-  @supports (animation-timeline: view()) {
-    .reveal { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% cover 22%; }
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition: none !important; animation: none !important; }
+.hero h1 { animation: rise .8s cubic-bezier(.2, .7, .2, 1) both; }
+.lead { animation: rise .8s .1s cubic-bezier(.2, .7, .2, 1) both; }
+.actions { animation: rise .8s .2s cubic-bezier(.2, .7, .2, 1) both; }
+.needs { animation: rise .8s .28s cubic-bezier(.2, .7, .2, 1) both; }
+.desk { animation: rise 1s .35s cubic-bezier(.2, .7, .2, 1) both; }
+.hand { animation: slide-in 1s .6s cubic-bezier(.2, .7, .2, 1) both; }
+.obi { animation: band .7s .95s cubic-bezier(.7, 0, .2, 1) both; }
+.obi span { display: inline-block; animation: appear .5s 1.5s both; }
+@supports (animation-timeline: view()) {
+  .reveal { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% cover 22%; }
 }
