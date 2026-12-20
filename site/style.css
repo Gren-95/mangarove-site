@@ -60,7 +60,8 @@
 
 /* ---- Base ---- */
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-padding-top: 5.5rem; }
+/* Links within the page glide there, also with reduced motion: the reader asked to go. */
+html { scroll-padding-top: 5.5rem; scroll-behavior: smooth; }
 body {
   margin: 0;
   background: var(--canvas);
@@ -220,7 +221,6 @@ h3 { margin: 0 0 .6rem; font-size: clamp(1.25rem, 2.6vw, 1.55rem); line-height: 
 @keyframes band { from { transform: scaleX(0); } }
 @keyframes appear { from { opacity: 0; } }
 @media (prefers-reduced-motion: no-preference) {
-  html { scroll-behavior: smooth; }
   .hero h1 { animation: rise .8s cubic-bezier(.2, .7, .2, 1) both; }
   .lead { animation: rise .8s .1s cubic-bezier(.2, .7, .2, 1) both; }
   .actions { animation: rise .8s .2s cubic-bezier(.2, .7, .2, 1) both; }
