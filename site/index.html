@@ -38,8 +38,8 @@
         "url": "https://gren-95.github.io/mangarove-site/",
         "applicationCategory": "MultimediaApplication",
         "applicationSubCategory": "Manga reader",
-        "operatingSystem": "Linux (Docker), any browser",
-        "softwareVersion": "0.40.0",
+        "operatingSystem": "Linux (Docker, amd64 and arm64), any browser",
+        "softwareVersion": "0.41.0",
         "license": "https://www.gnu.org/licenses/gpl-3.0.html",
         "isAccessibleForFree": true,
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -266,13 +266,13 @@
       <h2 id="start-title">Get started</h2>
       <ol>
         <li>Have Docker and a computer that stays on. If you run <a href="https://github.com/Suwayomi/Suwayomi-Server">Suwayomi</a> already, keep it.</li>
-        <li>Download the example Compose file, which starts Suwayomi and Mangarove together:
+        <li>Download the example Compose file, which starts Suwayomi and Mangarove together from ready images, for amd64 and arm64 such as a Raspberry Pi:
           <pre><code>curl -o compose.yaml https://raw.githubusercontent.com/Gren-95/mangarove/main/compose.example.yaml
 docker compose up -d</code></pre>
         </li>
         <li>Open <code>http://127.0.0.1:8080</code> on the same machine. Before you open it to anyone else, give it a login.</li>
       </ol>
-      <p class="more">The <a href="https://github.com/Gren-95/mangarove/blob/main/docs/install.md">install guide</a> covers Docker without Compose, an existing Suwayomi, updates and backups. Questions and ideas go to the <a href="https://github.com/Gren-95/mangarove/issues">issues</a>.</p>
+      <p class="more">The <a href="https://github.com/Gren-95/mangarove/blob/main/docs/install.md">install guide</a> covers Docker without Compose, an existing Suwayomi, updates, backups and building the image yourself. Questions and ideas go to the <a href="https://github.com/Gren-95/mangarove/issues">issues</a>.</p>
     </section>
   </main>
 
