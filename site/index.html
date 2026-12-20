@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Mangarove: a fast web reader for your Suwayomi library</title>
+  <meta name="description" content="Mangarove is a small, fast, self-hosted web reader for manga in your Suwayomi library: long strip and paged reading, updates, a release calendar, offline reading on your phone and more. It needs Suwayomi and comes with no manga.">
+  <link rel="canonical" href="https://gren-95.github.io/mangarove-site/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mangarove: a fast web reader for your Suwayomi library">
+  <meta property="og:description" content="A small, fast, self-hosted reader for the manga in your Suwayomi library. Needs Suwayomi, comes with no manga.">
+  <meta property="og:url" content="https://gren-95.github.io/mangarove-site/">
+  <meta property="og:image" content="https://gren-95.github.io/mangarove-site/img/social-preview.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="The Mangarove icon, a manga volume with a yellow band, beside its name">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#171a27">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/m-plus-2-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="top">
+    <a class="brand" href="./"><img src="img/icon.svg" alt="" width="32" height="32"> Mangarove</a>
+    <nav aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#start">Get started</a>
+      <a href="https://github.com/Gren-95/mangarove">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <h1 id="title">Mangarove</h1>
+      <p class="lead">A fast web reader for the manga in your <a href="https://github.com/Suwayomi/Suwayomi-Server">Suwayomi</a> library. Self-hosted, for one reader, on a phone or a big screen.</p>
+      <p class="actions">
+        <a class="button" href="#start">Get started</a>
+        <a class="button quiet" href="https://github.com/Gren-95/mangarove">Code and releases</a>
+      </p>
+      <p class="needs">Mangarove needs a running Suwayomi server and comes with no manga: your sources, library and progress are Suwayomi's.</p>
+      <figure class="shot">
+        <picture>
+          <source media="(prefers-color-scheme: light)" srcset="img/library.webp">
+          <img src="img/library-dark.webp" width="1280" height="800" alt="The Mangarove library: a grid of covers with yellow bands counting unread chapters, filters above and categories in the sidebar">
+        </picture>
+        <figcaption class="obi">Finished pages from the server, a few KB of script on top</figcaption>
+      </figure>
+    </section>
+
+    <section id="features" class="features" aria-labelledby="features-title">
+      <h2 id="features-title">What it does</h2>
+
+      <article class="feature">
+        <img src="img/reader.webp" width="1280" height="800" loading="lazy" alt="The reader in long strip mode: the chapter list on the left and a page in the middle">
+        <div>
+          <h3>Reading that keeps up</h3>
+          <p>Long strip or paged, one page or two, right to left or left to right. Pages load ahead, and you pick up exactly where you stopped. Keys, zoom, brightness, scrolling by itself, and settings for each title.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <img src="img/updates.webp" width="1280" height="800" loading="lazy" alt="Updates: new chapters of each title, grouped by day">
+        <div>
+          <h3>New chapters at a glance</h3>
+          <p>Updates by day, your history, bookmarks, downloads and a library you can filter, sort and search. Duplicate titles are found for you, and a title can move to another source with its progress.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <img src="img/title.webp" width="1280" height="800" loading="lazy" alt="A title's page: cover, Continue button, tags and the chapter list">
+        <div>
+          <h3>Everything about a title</h3>
+          <p>One button continues where you left off. Details and discussion from AniList and MangaUpdates, scanlation groups, missing chapters, your own notes, and trackers such as AniList and MyAnimeList kept up to date.</p>
+        </div>
+      </article>
+
+      <article class="feature phone">
+        <div class="pair">
+          <img src="img/phone-library.webp" width="780" height="1688" loading="lazy" alt="The library on a phone, with a bottom bar">
+          <img src="img/phone-reader.webp" width="780" height="1688" loading="lazy" alt="The reader on a phone">
+        </div>
+        <div>
+          <h3>Made for your phone</h3>
+          <p>Install it as an app, keep chapters on the device to read without a connection, and get a notification when new chapters arrive. Progress made offline is sent once you are back.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <img src="img/calendar.webp" width="1280" height="800" loading="lazy" alt="The release calendar: titles expected this week, each on its day">
+        <div>
+          <h3>When the next chapter comes</h3>
+          <p>A release calendar worked out from each title's history, and statistics of what you read: by day, week or month, the time of day, and your most read titles and tags.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <img src="img/automation.webp" width="1280" height="800" loading="lazy" alt="Automation settings: downloading ahead, cleaning up and messages">
+        <div>
+          <h3>Works while you don't</h3>
+          <p>Downloads ahead of where you read and cleans up after. Messages through Telegram, Web Push, ntfy, Discord or any webhook, feeds for your feed reader, and an example for Home Assistant.</p>
+        </div>
+      </article>
+
+      <ul class="also">
+        <li><strong>Sign in your way.</strong> Behind your login proxy, with its own password, or through your identity provider such as Authelia, Authentik or Keycloak.</li>
+        <li><strong>Eleven languages.</strong> English, German, Japanese, Estonian, Spanish, Portuguese, French, Russian, Chinese, Korean and Indonesian.</li>
+        <li><strong>Sources without the extra page.</strong> Add and update sources, browse and search across them, and make Suwayomi backups.</li>
+        <li><strong>Komga and Kavita too.</strong> Scans them after downloads, and marks chapters read there when you read them here.</li>
+        <li><strong>For everyone.</strong> Keyboard and screen reader friendly, five themes, and a choice of accent colour.</li>
+        <li><strong>Small and quick.</strong> One Rust binary that sends finished HTML. No tracking, nothing loaded from elsewhere.</li>
+      </ul>
+    </section>
+
+    <section id="start" class="start" aria-labelledby="start-title">
+      <h2 id="start-title">Get started</h2>
+      <ol>
+        <li>Have Docker and a computer that stays on. If you run <a href="https://github.com/Suwayomi/Suwayomi-Server">Suwayomi</a> already, keep it.</li>
+        <li>Download the example Compose file, which starts Suwayomi and Mangarove together:
+          <pre><code>curl -o compose.yaml https://raw.githubusercontent.com/Gren-95/mangarove/main/compose.example.yaml
+docker compose up -d</code></pre>
+        </li>
+        <li>Open <code>http://127.0.0.1:8080</code> on the same machine. Before you open it to anyone else, give it a login: its own, your identity provider's, or a proxy in front.</li>
+      </ol>
+      <p class="more">The <a href="https://github.com/Gren-95/mangarove/blob/main/docs/install.md">install guide</a> covers Docker without Compose, an existing Suwayomi, updates and backups. Questions and ideas go to the <a href="https://github.com/Gren-95/mangarove/issues">issues</a>.</p>
+    </section>
+  </main>
+
+  <footer class="bottom">
+    <p>Mangarove is free software under the <a href="https://github.com/Gren-95/mangarove/blob/main/LICENSE">GPL-3.0</a>. It is not part of Suwayomi.</p>
+    <p><a href="https://github.com/Gren-95/mangarove">Code</a> <a href="https://github.com/Gren-95/mangarove/releases">Releases</a> <a href="https://github.com/Gren-95/mangarove/blob/main/CHANGELOG.md">Changes</a> <a href="https://paypal.me/gren9559">Buy me a coffee</a></p>
+  </footer>
+</body>
+</html>

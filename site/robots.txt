@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gren-95.github.io/mangarove-site/sitemap.xml

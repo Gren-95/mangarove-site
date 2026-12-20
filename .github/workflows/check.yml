@@ -1,0 +1,26 @@
+# Pull requests: valid HTML, and no broken links within the site or to elsewhere.
+name: Check
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  html:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Valid HTML
+        run: npx --yes html-validate@9 site/*.html
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # The site lives under /mangarove-site/ on Pages, as the 404 page's <base> says.
+      - name: The site where Pages puts it
+        run: mkdir -p serve && cp -r site serve/mangarove-site
+      - name: Links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --max-retries 3 --root-dir ${{ github.workspace }}/serve --exclude '^https://gren-95\.github\.io/' serve/mangarove-site/index.html serve/mangarove-site/404.html
+          fail: true
