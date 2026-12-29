@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Mangarove: a fast, self-hosted manga reader for Suwayomi</title>
-  <meta name="description" content="Mangarove is a free, self-hosted web reader for the manga in your Suwayomi library: long strip and paged reading, new chapters and a release calendar, offline reading on your phone, trackers, automation and eleven languages. It needs Suwayomi and comes with no manga.">
+  <meta name="description" content="Mangarove is a free, self-hosted web reader for the manga in your Suwayomi library: long strip and paged reading, new chapters and a release calendar, offline reading on your phone, trackers, automation, themes and patterns, and eleven languages. It needs Suwayomi and comes with no manga.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://gren-95.github.io/mangarove-site/">
   <meta property="og:type" content="website">
@@ -39,7 +39,7 @@
         "applicationCategory": "MultimediaApplication",
         "applicationSubCategory": "Manga reader",
         "operatingSystem": "Linux (Docker, amd64 and arm64), any browser",
-        "softwareVersion": "0.41.0",
+        "softwareVersion": "0.70.0",
         "license": "https://www.gnu.org/licenses/gpl-3.0.html",
         "isAccessibleForFree": true,
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -47,7 +47,7 @@
         "screenshot": "https://gren-95.github.io/mangarove-site/img/library-dark.webp",
         "softwareRequirements": "Suwayomi-Server",
         "inLanguage": ["en", "de", "ja", "et", "es", "pt-BR", "fr", "ru", "zh-Hans", "ko", "id"],
-        "featureList": "Long strip and paged reading, new chapters and history, release calendar, reading statistics, offline reading as an installed app, notifications, trackers, automation and webhooks, sources and backups without Suwayomi's own page, built-in login or OpenID Connect",
+        "featureList": "Long strip and paged reading, new chapters and history, release calendar, reading statistics, themes with accent colours and background patterns, offline reading as an installed app, notifications, trackers, automation and webhooks, sources and backups without Suwayomi's own page, built-in login or OpenID Connect",
         "sameAs": ["https://github.com/Gren-95/mangarove"]
       },
       {
@@ -126,8 +126,19 @@
         </figure>
         <div>
           <h3>Reading that keeps up</h3>
-          <p>Long strip or paged, one page or two, right to left or left to right. Pages load ahead, chapters far behind are let go, and you pick up exactly where you stopped. Keys, zoom, brightness and a warm filter, scrolling by itself, and settings for each title.</p>
+          <p>Long strip or paged, one page or two, right to left or left to right. Pages load ahead, chapters far behind are let go, and you pick up exactly where you stopped. Keys, zoom, brightness and a warm filter, tapping to scroll or scrolling by itself, and settings for each title.</p>
         </div>
+      </article>
+
+      <article class="looks reveal" aria-labelledby="looks-title">
+        <div>
+          <h3 id="looks-title">Make it feel like home</h3>
+          <p>Light, dark, black, rustic or emerald, with eight accent colours or your own. Behind the pages, a quiet pattern: mangroves, cats, waves, a quilted cushion, rough paper and more, as strong as you like. Try each look as large as your screen before you choose it.</p>
+        </div>
+        <figure class="hands">
+          <img src="img/look-rustic.webp" width="1280" height="800" loading="lazy" alt="The library in the Rustic theme: warm red-brown, orange accents and rough paper behind the covers">
+          <img src="img/look-emerald.webp" width="1280" height="800" loading="lazy" alt="The library in the Emerald theme: old green, yellow accents and a quilted cushion behind the covers">
+        </figure>
       </article>
 
       <article class="feature reveal">
@@ -148,7 +159,7 @@
         </figure>
         <div>
           <h3>Everything about a title</h3>
-          <p>One button continues where you left off. Details and discussion from AniList and MangaUpdates, scanlation groups, missing chapters, your own notes, and trackers such as AniList and MyAnimeList kept up to date as you read.</p>
+          <p>A page in the colours of its cover, where one button continues where you left off. Details and discussion from AniList and MangaUpdates, scanlation groups, missing and duplicate chapters, your own notes, and trackers such as AniList and MyAnimeList kept up to date as you read.</p>
         </div>
       </article>
 
@@ -164,6 +175,17 @@
         <div>
           <h3>Made for your phone</h3>
           <p>Install it as an app, keep chapters on the device to read without a connection, and get a notification when new chapters arrive. Progress made offline is sent once you are back.</p>
+        </div>
+      </article>
+
+      <article class="feature reveal">
+        <figure>
+          <img class="for-light" src="img/browse.webp" width="1280" height="800" loading="lazy" alt="Browsing a source: a grid of covers, with those already in the library dimmed">
+          <img class="for-dark" src="img/browse-dark.webp" width="1280" height="800" loading="lazy" alt="Browsing a source: a grid of covers, with those already in the library dimmed">
+        </figure>
+        <div>
+          <h3>Find something new</h3>
+          <p>Browse a source, see the latest titles of several at once, or search them all together. What you already have is marked, and one search field finds titles, pages and settings from anywhere.</p>
         </div>
       </article>
 
@@ -214,7 +236,7 @@
       <ul class="also reveal">
         <li><strong>Sign in your way</strong>Behind your login proxy, with its own password, or through your identity provider such as Authelia, Authentik or Keycloak.</li>
         <li><strong>Komga and Kavita too</strong>Scans them after downloads, and marks chapters read there when you read them here.</li>
-        <li><strong>For everyone</strong>Keyboard and screen reader friendly, five themes, and an accent colour of your choice.</li>
+        <li><strong>For everyone</strong>Keyboard and screen reader friendly, with contrast checked in every theme and accent colour.</li>
         <li><strong>Small and quick</strong>One Rust binary that sends finished HTML. No tracking, nothing loaded from elsewhere.</li>
       </ul>
     </section>
